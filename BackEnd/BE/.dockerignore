@@ -1,0 +1,13 @@
+.git
+.gitignore
+.gradle
+.gradle-local
+build
+bin
+.idea
+*.iml
+
+.env.local
+env.local
+
+README.md

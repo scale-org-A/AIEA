@@ -1,0 +1,29 @@
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+### Build tools ###
+build/
+bin/
+target/
+.gradle/
+.gradle-local/
+BackEnd/BE/.gradle-local/
+FrontEnd/client/dist/
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Local env secrets ###
+*.env
+.env
+.env.*
+BackEnd/BE/.env.local
+
+### Local scripts / scratch ###
+BcryptGen.java
+BcryptGen.class
